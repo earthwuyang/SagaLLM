@@ -2,3 +2,6 @@ colorama
 graphviz
 dotenv
 openai
+gradio==4.44.0
+huggingface_hub==0.24.6
+swarm
